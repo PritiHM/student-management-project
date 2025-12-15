@@ -1,0 +1,1 @@
+Professional Student Management System using React, Spring Boot, and MySQL.
